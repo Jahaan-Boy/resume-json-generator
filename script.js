@@ -49,10 +49,17 @@ function applyTheme(theme) {
 
 try {
   const savedTheme = localStorage.getItem(THEME_STORAGE_KEY);
-  applyTheme(savedTheme === "light" ? "light" : "dark");
+  if(savedTheme==="light" || savedTheme==="dark") {
+    applyTheme(savedTheme);
+  }
+  else{
+    applyTheme(
+      window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+  }
 } catch (error) {
   console.error("Could not restore theme preference:", error);
-  applyTheme("dark");
+  applyTheme(
+    window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
 }
 
 themeToggle.addEventListener("click", () => {

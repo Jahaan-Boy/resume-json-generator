@@ -82,8 +82,10 @@
                     type="text"
                     placeholder="e.g. Alex Morgan"
                     autocomplete="name"
+                    aria-describedby="full-name-error"
                     required
                   />
+                  <p class="field-error" id="full-name-error" aria-live="polite"></p>
                 </div>
                 <div class="field">
                   <label for="email"
@@ -95,8 +97,10 @@
                     type="email"
                     placeholder="alex@example.com"
                     autocomplete="email"
+                    aria-describedby="email-error"
                     required
                   />
+                  <p class="field-error" id="email-error" aria-live="polite"></p>
                 </div>
 
                 <!-- Phone Number -->
@@ -348,6 +352,7 @@
             <div>
               <span class="eyebrow">LIVE OUTPUT</span>
               <h2>Your resume data</h2>
+              <p id="draft-status" class="draft-status" role="status"></p>
             </div>
             <span class="live-dot">LIVE</span>
           </div>
@@ -461,6 +466,7 @@
           <div class="field">
             <label>End date</label
             ><input data-key="endDate" placeholder="2027 or Present" />
+            <p class="field-error" data-date-warning aria-live="polite"></p>
           </div>
           <div class="field full">
             <label>Grade / CGPA</label
@@ -492,6 +498,10 @@
           <div class="field">
             <label>End date</label
             ><input data-key="endDate" placeholder="Present" />
+            <button type="button" class="button button-ghost present-shortcut" data-set-present>
+              Set to Present
+            </button>
+            <p class="field-error" data-date-warning aria-live="polite"></p>
           </div>
           <div class="field full">
             <label>Description</label
@@ -630,6 +640,7 @@
           <div class="field">
             <label>End date</label
             ><input data-key="endDate" placeholder="Present" />
+            <p class="field-error" data-date-warning aria-live="polite"></p>
           </div>
           <div class="field full">
             <label>Description</label

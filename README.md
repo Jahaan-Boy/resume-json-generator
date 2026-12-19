@@ -211,12 +211,17 @@ The example is illustrative; fields are populated based on the information enter
 
 ```
 resume-json-generator/
-├── .github/         # GitHub configuration
+├── .github/
+│   └── PULL_REQUEST_TEMPLATE.md
 ├── public/
-│   └── logo.png     # Application logo
+│   ├── logo.png     # Application logo
+│   ├── preview-dark.png
+│   └── preview-light.png
+├── CONTRIBUTING.md  # Contribution guidelines
 ├── countries.js     # Country data used by the form
 ├── favicon.png      # Site favicon
 ├── index.html       # Form structure and page layout
+├── resume.schema.json # Schema for the exported resume
 ├── style.css        # Styling and responsive layout
 ├── script.js        # Form navigation, data collection, autosave, and JSON export
 ├── README.md        # Project documentation
@@ -229,8 +234,11 @@ resume-json-generator/
 - CSS
 - Vanilla JavaScript
 - Browser APIs: Local Storage, Clipboard API, and Blob downloads
+- Font Awesome icons loaded from cdnjs
+- DM Sans and Manrope fonts loaded from Google Fonts
 
-No framework, backend, database, or third-party package is required.
+Run the app by opening `index.html`. There is no package installation or
+backend setup. The icons and web fonts are fetched by the browser.
 
 ## Privacy
 
